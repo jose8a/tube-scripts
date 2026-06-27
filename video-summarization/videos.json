@@ -1,0 +1,9 @@
+{
+  "llm": "claude",
+  "output": "summary.md",
+  "videos": [
+    "https://www.youtube.com/watch?v=EXAMPLE_ID_1",
+    "https://www.youtube.com/watch?v=EXAMPLE_ID_2",
+    "https://www.youtube.com/watch?v=EXAMPLE_ID_3"
+  ]
+}
